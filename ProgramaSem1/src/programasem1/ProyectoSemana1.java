@@ -1,4 +1,4 @@
-package proyectosemana1;
+package programasem1;
 
 import javax.swing.*;
 import java.awt.*;
