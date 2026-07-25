@@ -82,6 +82,7 @@ public void reset(int index){
     if(index<avion.length){
         avion[index]=null;
         reset(index + 1);
+        reset (index+10);
     }
 } 
 
@@ -130,8 +131,11 @@ public boolean cancelTicket(String Name){
      System.out.println("El total de ingresos generados fue: "+ingresos+" LPS");
      reset(0);
      System.out.println("ASIENTOS DISPONIBLES");
+     
  }
- 
+ public void avionDespachado(){
+    JOptionPane.showMessageDialog(null, "Avión despachado");
+}
     
 
     
